@@ -1,0 +1,27 @@
+{
+  "method": "TreeExplainer (SHAP)",
+  "model": "xgboost",
+  "samples_explained": 400,
+  "top_features": [
+    {
+      "feature": "secrets_exposure_score",
+      "mean_abs_shap": 4.17309
+    },
+    {
+      "feature": "api_calls_per_min",
+      "mean_abs_shap": 0.95855
+    },
+    {
+      "feature": "container_scan_critical",
+      "mean_abs_shap": 0.92063
+    },
+    {
+      "feature": "rbac_violations",
+      "mean_abs_shap": 0.84902
+    },
+    {
+      "feature": "commit_frequency_24h",
+      "mean_abs_shap": 0.74222
+    }
+  ]
+}

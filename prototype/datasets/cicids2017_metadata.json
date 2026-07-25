@@ -1,0 +1,40 @@
+{
+  "data_source": "full_machinelearningcsv",
+  "source_file": "8x official MachineLearningCSV (Monday..Friday)",
+  "source_url": "https://www.unb.ca/cic/datasets/ids-2017.html",
+  "files_loaded": {
+    "Monday": "Monday-WorkingHours.pcap_ISCX.csv",
+    "Tuesday": "Tuesday-WorkingHours.pcap_ISCX.csv",
+    "Wednesday": "Wednesday-workingHours.pcap_ISCX.csv",
+    "Thursday-WebAttacks": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+    "Thursday-Infiltration": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+    "Friday-Botnet": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+    "Friday-PortScan": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+    "Friday-DDoS": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+  },
+  "mapped_rows": 2830743,
+  "threat_rate": 0.197,
+  "records_per_source_day": {
+    "Wednesday": 692703,
+    "Monday": 529918,
+    "Tuesday": 445909,
+    "Thursday-Infiltration": 288602,
+    "Friday-PortScan": 286467,
+    "Friday-DDoS": 225745,
+    "Friday-Botnet": 191033,
+    "Thursday-WebAttacks": 170366
+  },
+  "records_per_attack_category": {
+    "BENIGN": 2273097,
+    "DoS": 252661,
+    "PortScan": 158930,
+    "DDoS": 128027,
+    "BruteForce": 13835,
+    "WebAttack": 2180,
+    "Bot": 1966,
+    "Infiltration": 36,
+    "Heartbleed": 11
+  },
+  "random_seed": 42,
+  "manual_install_path": "C:\\Users\\BAFFO\\Downloads\\PUBLICATIONS\\AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines\\prototype\\datasets\\cicids2017"
+}

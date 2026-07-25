@@ -1,0 +1,16 @@
+original_label,record_count,attack_category,binary_label,action,reason
+BENIGN,2273097,BENIGN,0,retain,BENIGN->0
+DoS Hulk,231073,DoS,1,retain,non-benign->1 (category DoS)
+PortScan,158930,PortScan,1,retain,non-benign->1 (category PortScan)
+DDoS,128027,DDoS,1,retain,non-benign->1 (category DDoS)
+DoS GoldenEye,10293,DoS,1,retain,non-benign->1 (category DoS)
+FTP-Patator,7938,BruteForce,1,retain,non-benign->1 (category BruteForce)
+SSH-Patator,5897,BruteForce,1,retain,non-benign->1 (category BruteForce)
+DoS slowloris,5796,DoS,1,retain,non-benign->1 (category DoS)
+DoS Slowhttptest,5499,DoS,1,retain,non-benign->1 (category DoS)
+Bot,1966,Bot,1,retain,non-benign->1 (category Bot)
+Web Attack � Brute Force,1507,WebAttack,1,retain,non-benign->1 (category WebAttack)
+Web Attack � XSS,652,WebAttack,1,retain,non-benign->1 (category WebAttack)
+Infiltration,36,Infiltration,1,retain,non-benign->1 (category Infiltration)
+Web Attack � Sql Injection,21,WebAttack,1,retain,non-benign->1 (category WebAttack)
+Heartbleed,11,Heartbleed,1,retain,non-benign->1 (category Heartbleed)

@@ -1,0 +1,44 @@
+{
+  "title": "AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark",
+  "description": "Reproducible research artifact for AI-driven threat detection in cloud-native DevSecOps CI/CD pipelines, with cross-domain evaluation on the complete CICIDS2017 MachineLearningCSV benchmark. Includes overlap-aware telemetry simulation, Isolation Forest / Random Forest / XGBoost detectors, rule-based SOC baseline, SHAP explainability, McNemar significance testing, and external validation on 2,830,743 labelled flows (native binary, multiclass, and transfer experiments).",
+  "creators": [
+    {
+      "name": "Lord Kingsley Baffoe",
+      "affiliation": "St Mary's University, Twickenham, London, United Kingdom",
+      "orcid": "0009-0001-2613-2875"
+    }
+  ],
+  "keywords": [
+    "DevSecOps",
+    "threat detection",
+    "machine learning",
+    "cloud-native security",
+    "CI/CD",
+    "MITRE ATT&CK",
+    "CICIDS2017",
+    "XGBoost",
+    "SHAP",
+    "anomaly detection",
+    "Kubernetes"
+  ],
+  "license": "mit",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.unb.ca/cic/datasets/ids-2017.html",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "communities": [],
+  "notes": "Author ORCID: https://orcid.org/0009-0001-2613-2875. Do not mint a DOI until GitHub release and camera-ready manuscript are finalised. CICIDS2017 raw CSV files are not redistributed; obtain from the Canadian Institute for Cybersecurity under their research terms."
+}

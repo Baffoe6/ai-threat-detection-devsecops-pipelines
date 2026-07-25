@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ML artifacts
+prototype/models/
+*.pkl
+*.joblib
+
+# Data (regenerate via scripts)
+prototype/datasets/*.csv
+!prototype/datasets/.gitkeep
+prototype/datasets/cicids2017/
+
+# Logs
+prototype/logs/*.log
+!prototype/logs/.gitkeep
+
+# Results (keep publication metrics; ignore bulky regenerable dumps)
+results/*.png
+results/*.json
+!results/.gitkeep
+!results/publication_metrics.json
+!results/evaluation_metrics.json
+!results/shap_analysis.json
+!results/artifact_verification.json
+!results/significance_tests.json
+!results/cicids2017_dataset_inventory.csv
+!results/cicids2017_label_mapping.csv
+!results/cicids2017_real_validation_log.txt
+results/*_backup_*/
+results/*_archive_*/
+
+# LaTeX build artifacts (keep main.tex / main.pdf / references.bib)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.blg
+paper/*.synctex.gz
+paper/*.fls
+paper/*.fdb_latexmk
+paper/latex_*.txt
+paper/latex_*.log
+paper/_page_preview/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.pem
+credentials.json

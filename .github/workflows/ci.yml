@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master, develop]
+  pull_request:
+    branches: [main, master, develop]
+
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Verify module imports
+        working-directory: prototype
+        run: |
+          python -c "from config import FEATURE_COLUMNS; assert len(FEATURE_COLUMNS) == 10"
+          python -c "import data_generator, detector, visualize_results, baselines, publication_eval, cicids_adapter, external_validation, explainability"
+
+      - name: Run end-to-end experiment
+        run: python prototype/train_evaluate.py
+
+      - name: Verify artifacts
+        run: |
+          test -f results/evaluation_metrics.json
+          test -f prototype/models/threat_detector.joblib
+          test -f prototype/datasets/devsecops_pipeline_logs.csv
+          test -f paper/figures/confusion_matrices.png
+          test -f paper/figures/roc_curves.png
+          test -f paper/figures/feature_importance.png
+          test -f paper/figures/model_comparison.png
+          test -f paper/figures/feature_distributions.png
+          test -f paper/figures/cv_results.png
+          test -f paper/figures/ablation_study.png
+          test -f paper/figures/mcc_comparison.png
+          test -f paper/figures/shap_summary.png
+          test -f paper/figures/shap_bar.png
+          test -f paper/figures/cicids2017_validation.png
+          test -f results/shap_analysis.json
+          test -f results/publication_metrics.json
+
+      - name: Upload experiment artifacts
+        if: matrix.python-version == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: experiment-results
+          path: |
+            results/evaluation_metrics.json
+            results/publication_metrics.json
+            paper/figures/*.png

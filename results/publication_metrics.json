@@ -1,0 +1,662 @@
+{
+  "experiment_metadata": {
+    "timestamp_utc": "2026-07-25T14:14:48.615141+00:00",
+    "author": "Lord Kingsley Baffoe",
+    "affiliation": "St Mary's University, Twickenham, London, UK",
+    "repository": "https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines",
+    "random_seed": 42,
+    "pipeline_command": "python prototype/train_evaluate.py",
+    "model_artifact": "prototype\\models\\threat_detector.joblib",
+    "model_saved_utc": "2026-07-25T14:14:48.494055+00:00",
+    "results_generated_from_latest_model": true
+  },
+  "holdout_test": [
+    {
+      "model_name": "isolation_forest",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "false_positive_rate": 0.0,
+      "mcc": 1.0,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          920,
+          0
+        ],
+        [
+          0,
+          80
+        ]
+      ]
+    },
+    {
+      "model_name": "random_forest",
+      "accuracy": 0.997,
+      "precision": 1.0,
+      "recall": 0.9625,
+      "f1_score": 0.9809,
+      "false_positive_rate": 0.0,
+      "mcc": 0.9795,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          920,
+          0
+        ],
+        [
+          3,
+          77
+        ]
+      ]
+    },
+    {
+      "model_name": "xgboost",
+      "accuracy": 0.998,
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1_score": 0.9873,
+      "false_positive_rate": 0.0,
+      "mcc": 0.9863,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          920,
+          0
+        ],
+        [
+          2,
+          78
+        ]
+      ]
+    }
+  ],
+  "cross_validation": [
+    {
+      "model_name": "isolation_forest",
+      "accuracy": 0.9996,
+      "accuracy_std": 0.0005,
+      "precision": 0.9951,
+      "precision_std": 0.006,
+      "recall": 1.0,
+      "recall_std": 0.0,
+      "f1_score": 0.9975,
+      "f1_score_std": 0.003,
+      "false_positive_rate": 0.0004,
+      "false_positive_rate_std": 0.0005,
+      "mcc": 0.9973,
+      "mcc_std": 0.0033,
+      "roc_auc": 1.0,
+      "roc_auc_std": 0.0,
+      "folds": 5
+    },
+    {
+      "model_name": "random_forest",
+      "accuracy": 0.9994,
+      "accuracy_std": 0.0005,
+      "precision": 1.0,
+      "precision_std": 0.0,
+      "recall": 0.9925,
+      "recall_std": 0.0061,
+      "f1_score": 0.9962,
+      "f1_score_std": 0.0031,
+      "false_positive_rate": 0.0,
+      "false_positive_rate_std": 0.0,
+      "mcc": 0.9959,
+      "mcc_std": 0.0033,
+      "roc_auc": 1.0,
+      "roc_auc_std": 0.0,
+      "folds": 5
+    },
+    {
+      "model_name": "xgboost",
+      "accuracy": 0.9986,
+      "accuracy_std": 0.0014,
+      "precision": 0.9951,
+      "precision_std": 0.0099,
+      "recall": 0.9875,
+      "recall_std": 0.0137,
+      "f1_score": 0.9912,
+      "f1_score_std": 0.0085,
+      "false_positive_rate": 0.0004,
+      "false_positive_rate_std": 0.0009,
+      "mcc": 0.9905,
+      "mcc_std": 0.0092,
+      "roc_auc": 1.0,
+      "roc_auc_std": 0.0001,
+      "folds": 5
+    }
+  ],
+  "ablation_study": [
+    {
+      "config_name": "clean_separation",
+      "benign_outlier_ratio": 0.0,
+      "stealthy_threat_ratio": 0.0,
+      "feature_noise_std": 0.0,
+      "xgboost_f1_mean": 1.0,
+      "xgboost_f1_std": 0.0,
+      "xgboost_fpr_mean": 0.0,
+      "rule_f1": 0.9877,
+      "rule_fpr": 0.0022,
+      "rule_recall": 1.0,
+      "xgboost_recall_mean": 1.0
+    },
+    {
+      "config_name": "partial_overlap",
+      "benign_outlier_ratio": 0.1,
+      "stealthy_threat_ratio": 0.15,
+      "feature_noise_std": 0.04,
+      "xgboost_f1_mean": 0.9911,
+      "xgboost_f1_std": 0.0095,
+      "xgboost_fpr_mean": 0.0002,
+      "rule_f1": 0.972,
+      "rule_fpr": 0.0048,
+      "rule_recall": 0.9975,
+      "xgboost_recall_mean": 0.985
+    },
+    {
+      "config_name": "full_overlap",
+      "benign_outlier_ratio": 0.18,
+      "stealthy_threat_ratio": 0.3,
+      "feature_noise_std": 0.08,
+      "xgboost_f1_mean": 0.9912,
+      "xgboost_f1_std": 0.0085,
+      "xgboost_fpr_mean": 0.0004,
+      "rule_f1": 0.9697,
+      "rule_fpr": 0.0054,
+      "rule_recall": 1.0,
+      "xgboost_recall_mean": 0.9875
+    }
+  ],
+  "rule_based_baseline": {
+    "model_name": "rule_based_baseline",
+    "accuracy": 0.995,
+    "precision": 0.9412,
+    "recall": 1.0,
+    "f1_score": 0.9697,
+    "false_positive_rate": 0.0054,
+    "mcc": 0.9675,
+    "confusion_matrix": [
+      [
+        4575,
+        25
+      ],
+      [
+        0,
+        400
+      ]
+    ]
+  },
+  "inference_latency_ms": 1.45,
+  "external_validation_cicids2017": {
+    "dataset": "CICIDS2017 (mapped to pipeline features)",
+    "data_source": "full_machinelearningcsv",
+    "evaluation_mode": "full_dataset",
+    "source_file": "8x official MachineLearningCSV (Monday..Friday)",
+    "files_loaded": {
+      "Monday": "Monday-WorkingHours.pcap_ISCX.csv",
+      "Tuesday": "Tuesday-WorkingHours.pcap_ISCX.csv",
+      "Wednesday": "Wednesday-workingHours.pcap_ISCX.csv",
+      "Thursday-WebAttacks": "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "Thursday-Infiltration": "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "Friday-Botnet": "Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "Friday-PortScan": "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "Friday-DDoS": "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+    },
+    "mapped_rows": 2830743,
+    "n_benign": 2273097,
+    "n_attack": 557646,
+    "threat_rate": 0.197,
+    "attack_labels": {
+      "DoS Hulk": 231073,
+      "PortScan": 158930,
+      "DDoS": 128027,
+      "DoS GoldenEye": 10293,
+      "FTP-Patator": 7938,
+      "SSH-Patator": 5897,
+      "DoS slowloris": 5796,
+      "DoS Slowhttptest": 5499,
+      "Bot": 1966,
+      "Web Attack \ufffd Brute Force": 1507,
+      "Web Attack \ufffd XSS": 652,
+      "Infiltration": 36,
+      "Web Attack \ufffd Sql Injection": 21,
+      "Heartbleed": 11
+    },
+    "attack_category_distribution": {
+      "BENIGN": 2273097,
+      "DoS": 252661,
+      "PortScan": 158930,
+      "DDoS": 128027,
+      "BruteForce": 13835,
+      "WebAttack": 2180,
+      "Bot": 1966,
+      "Infiltration": 36,
+      "Heartbleed": 11
+    },
+    "source_day_distribution": {
+      "Wednesday": 692703,
+      "Monday": 529918,
+      "Tuesday": 445909,
+      "Thursday-Infiltration": 288602,
+      "Friday-PortScan": 286467,
+      "Friday-DDoS": 225745,
+      "Friday-Botnet": 191033,
+      "Thursday-WebAttacks": 170366
+    },
+    "native_cicids2017": {
+      "description": "Train XGBoost on 80% CICIDS2017 mapped, test on 20% (binary)",
+      "xgboost": {
+        "accuracy": 0.9153,
+        "precision": 0.7035,
+        "recall": 0.9854,
+        "f1_score": 0.821,
+        "mcc": 0.7862,
+        "roc_auc": 0.9873,
+        "pr_auc": 0.9494,
+        "false_positive_rate": 0.1019,
+        "false_negative_rate": 0.0146,
+        "confusion_matrix": [
+          [
+            408307,
+            46313
+          ],
+          [
+            1624,
+            109905
+          ]
+        ],
+        "threshold": 0.5,
+        "train_size": 2264594,
+        "test_size": 566149,
+        "n_benign_test": 454620,
+        "n_attack_test": 111529,
+        "train_time_sec": 9.586,
+        "inference_ms_per_event": 0.0005
+      },
+      "rule_baseline": {
+        "f1_score": 0.0122,
+        "mcc": -0.1376,
+        "false_positive_rate": 0.1064,
+        "precision": 0.0199,
+        "recall": 0.0088
+      }
+    },
+    "native_multiclass_cicids2017": {
+      "description": "XGBoost multiclass across canonical CICIDS2017 attack categories",
+      "classifier": "XGBClassifier(multi:softprob)",
+      "hyperparameters": {
+        "n_estimators": 150,
+        "max_depth": 6,
+        "learning_rate": 0.1,
+        "random_state": 42,
+        "objective": "multi:softprob",
+        "eval_metric": "mlogloss"
+      },
+      "n_classes": 9,
+      "class_labels": [
+        "BENIGN",
+        "Bot",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "Heartbleed",
+        "Infiltration",
+        "PortScan",
+        "WebAttack"
+      ],
+      "accuracy": 0.9447,
+      "mcc": 0.8401,
+      "macro_precision": 0.7837,
+      "macro_recall": 0.6021,
+      "macro_f1": 0.6195,
+      "weighted_precision": 0.9461,
+      "weighted_recall": 0.9447,
+      "weighted_f1": 0.9444,
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.972,
+          "recall": 0.9655,
+          "f1_score": 0.9688,
+          "support": 454620
+        },
+        "Bot": {
+          "precision": 0.5833,
+          "recall": 0.0178,
+          "f1_score": 0.0346,
+          "support": 393
+        },
+        "BruteForce": {
+          "precision": 0.9932,
+          "recall": 0.7882,
+          "f1_score": 0.8789,
+          "support": 2767
+        },
+        "DDoS": {
+          "precision": 0.9019,
+          "recall": 0.7836,
+          "f1_score": 0.8386,
+          "support": 25606
+        },
+        "DoS": {
+          "precision": 0.8231,
+          "recall": 0.9044,
+          "f1_score": 0.8618,
+          "support": 50532
+        },
+        "Heartbleed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 2
+        },
+        "Infiltration": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        "PortScan": {
+          "precision": 0.8069,
+          "recall": 0.8768,
+          "f1_score": 0.8404,
+          "support": 31786
+        },
+        "WebAttack": {
+          "precision": 0.973,
+          "recall": 0.0826,
+          "f1_score": 0.1522,
+          "support": 436
+        }
+      },
+      "confusion_matrix": [
+        [
+          438952,
+          5,
+          12,
+          1163,
+          9142,
+          0,
+          0,
+          5345,
+          1
+        ],
+        [
+          381,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0
+        ],
+        [
+          576,
+          0,
+          2181,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          4179,
+          0,
+          0,
+          20066,
+          406,
+          0,
+          0,
+          955,
+          0
+        ],
+        [
+          3641,
+          0,
+          0,
+          836,
+          45702,
+          0,
+          0,
+          353,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3458,
+          0,
+          3,
+          183,
+          271,
+          0,
+          0,
+          27871,
+          0
+        ],
+        [
+          397,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          36
+        ]
+      ],
+      "train_size": 2264594,
+      "test_size": 566149,
+      "train_time_sec": 81.375
+    },
+    "transfer_simulated_to_cicids": {
+      "description": "Train XGBoost on simulated DevSecOps, test on full CICIDS2017 mapped (binary)",
+      "xgboost": {
+        "accuracy": 0.391,
+        "precision": 0.124,
+        "recall": 0.3448,
+        "f1_score": 0.1824,
+        "mcc": -0.202,
+        "roc_auc": 0.3131,
+        "pr_auc": 0.1509,
+        "false_positive_rate": 0.5976,
+        "false_negative_rate": 0.6552,
+        "confusion_matrix": [
+          [
+            914667,
+            1358430
+          ],
+          [
+            365365,
+            192281
+          ]
+        ],
+        "threshold": 0.5,
+        "train_size": 5000,
+        "test_size": 2830743,
+        "n_benign_test": 2273097,
+        "n_attack_test": 557646,
+        "train_time_sec": 0.239,
+        "inference_ms_per_event": 0.0002
+      }
+    },
+    "significance_tests": {
+      "mcnemar_xgboost_vs_rule_baseline_cicids": {
+        "contingency_table": [
+          [
+            362407,
+            155805
+          ],
+          [
+            45009,
+            2928
+          ]
+        ],
+        "contingency_legend": {
+          "table[0][0]": "both_correct",
+          "table[0][1]": "a_correct_b_wrong",
+          "table[1][0]": "a_wrong_b_correct",
+          "table[1][1]": "both_wrong"
+        },
+        "discordant_pairs": 200814,
+        "statistic": 61128.8656,
+        "p_value": 0.0,
+        "method": "chi2_continuity_corrected",
+        "significance_threshold": 0.05,
+        "significant": true,
+        "comparison": "xgboost_vs_rule_baseline",
+        "dataset": "cicids2017_native_test_partition",
+        "test_size": 566149,
+        "interpretation": "XGBoost and the rule baseline differ significantly on CICIDS2017"
+      }
+    }
+  },
+  "shap_explainability": {
+    "method": "TreeExplainer (SHAP)",
+    "model": "xgboost",
+    "samples_explained": 400,
+    "top_features": [
+      {
+        "feature": "secrets_exposure_score",
+        "mean_abs_shap": 4.17309
+      },
+      {
+        "feature": "api_calls_per_min",
+        "mean_abs_shap": 0.95855
+      },
+      {
+        "feature": "container_scan_critical",
+        "mean_abs_shap": 0.92063
+      },
+      {
+        "feature": "rbac_violations",
+        "mean_abs_shap": 0.84902
+      },
+      {
+        "feature": "commit_frequency_24h",
+        "mean_abs_shap": 0.74222
+      }
+    ]
+  },
+  "significance_tests": {
+    "mcnemar_xgboost_vs_rule_simulated": {
+      "contingency_table": [
+        [
+          998,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "contingency_legend": {
+        "table[0][0]": "both_correct",
+        "table[0][1]": "a_correct_b_wrong",
+        "table[1][0]": "a_wrong_b_correct",
+        "table[1][1]": "both_wrong"
+      },
+      "discordant_pairs": 2,
+      "statistic": 0.0,
+      "p_value": 0.5,
+      "method": "exact_binomial",
+      "significance_threshold": 0.05,
+      "significant": false,
+      "comparison": "xgboost_vs_rule_baseline",
+      "dataset": "simulated_holdout",
+      "test_size": 1000,
+      "interpretation": "No significant difference detected"
+    },
+    "mcnemar_rf_vs_xgboost_simulated": {
+      "contingency_table": [
+        [
+          997,
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "contingency_legend": {
+        "table[0][0]": "both_correct",
+        "table[0][1]": "a_correct_b_wrong",
+        "table[1][0]": "a_wrong_b_correct",
+        "table[1][1]": "both_wrong"
+      },
+      "discordant_pairs": 1,
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "method": "exact_binomial",
+      "significance_threshold": 0.05,
+      "significant": false,
+      "comparison": "random_forest_vs_xgboost",
+      "dataset": "simulated_holdout",
+      "test_size": 1000,
+      "interpretation": "No significant difference detected"
+    },
+    "mcnemar_xgboost_vs_rule_baseline_cicids": {
+      "contingency_table": [
+        [
+          362407,
+          155805
+        ],
+        [
+          45009,
+          2928
+        ]
+      ],
+      "contingency_legend": {
+        "table[0][0]": "both_correct",
+        "table[0][1]": "a_correct_b_wrong",
+        "table[1][0]": "a_wrong_b_correct",
+        "table[1][1]": "both_wrong"
+      },
+      "discordant_pairs": 200814,
+      "statistic": 61128.8656,
+      "p_value": 0.0,
+      "method": "chi2_continuity_corrected",
+      "significance_threshold": 0.05,
+      "significant": true,
+      "comparison": "xgboost_vs_rule_baseline",
+      "dataset": "cicids2017_native_test_partition",
+      "test_size": 566149,
+      "interpretation": "XGBoost and the rule baseline differ significantly on CICIDS2017"
+    }
+  },
+  "artifact_verification": {
+    "verified_at": "2026-07-25T14:14:59.261122+00:00",
+    "model_artifact": "prototype\\models\\threat_detector.joblib",
+    "model_timestamp_utc": "2026-07-25T14:14:48.494055+00:00",
+    "figures_count": 11,
+    "figures_expected": 11,
+    "status": "PASS",
+    "issues": []
+  }
+}

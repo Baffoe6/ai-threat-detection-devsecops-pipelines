@@ -1,0 +1,86 @@
+{
+  "mcnemar_xgboost_vs_rule_simulated": {
+    "contingency_table": [
+      [
+        998,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "contingency_legend": {
+      "table[0][0]": "both_correct",
+      "table[0][1]": "a_correct_b_wrong",
+      "table[1][0]": "a_wrong_b_correct",
+      "table[1][1]": "both_wrong"
+    },
+    "discordant_pairs": 2,
+    "statistic": 0.0,
+    "p_value": 0.5,
+    "method": "exact_binomial",
+    "significance_threshold": 0.05,
+    "significant": false,
+    "comparison": "xgboost_vs_rule_baseline",
+    "dataset": "simulated_holdout",
+    "test_size": 1000,
+    "interpretation": "No significant difference detected"
+  },
+  "mcnemar_rf_vs_xgboost_simulated": {
+    "contingency_table": [
+      [
+        997,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "contingency_legend": {
+      "table[0][0]": "both_correct",
+      "table[0][1]": "a_correct_b_wrong",
+      "table[1][0]": "a_wrong_b_correct",
+      "table[1][1]": "both_wrong"
+    },
+    "discordant_pairs": 1,
+    "statistic": 0.0,
+    "p_value": 1.0,
+    "method": "exact_binomial",
+    "significance_threshold": 0.05,
+    "significant": false,
+    "comparison": "random_forest_vs_xgboost",
+    "dataset": "simulated_holdout",
+    "test_size": 1000,
+    "interpretation": "No significant difference detected"
+  },
+  "mcnemar_xgboost_vs_rule_baseline_cicids": {
+    "contingency_table": [
+      [
+        362407,
+        155805
+      ],
+      [
+        45009,
+        2928
+      ]
+    ],
+    "contingency_legend": {
+      "table[0][0]": "both_correct",
+      "table[0][1]": "a_correct_b_wrong",
+      "table[1][0]": "a_wrong_b_correct",
+      "table[1][1]": "both_wrong"
+    },
+    "discordant_pairs": 200814,
+    "statistic": 61128.8656,
+    "p_value": 0.0,
+    "method": "chi2_continuity_corrected",
+    "significance_threshold": 0.05,
+    "significant": true,
+    "comparison": "xgboost_vs_rule_baseline",
+    "dataset": "cicids2017_native_test_partition",
+    "test_size": 566149,
+    "interpretation": "XGBoost and the rule baseline differ significantly on CICIDS2017"
+  }
+}

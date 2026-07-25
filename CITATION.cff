@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark"
+message: "If you use this software, dataset generator, or experimental results, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Lord Kingsley
+    family-names: Baffoe
+    affiliation: "St Mary's University, Twickenham, London, United Kingdom"
+    email: 2416509@live.stmarys.ac.uk
+    orcid: "https://orcid.org/0009-0001-2613-2875"
+repository-code: "https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines"
+url: "https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines"
+license: MIT
+version: 1.0.0
+date-released: "2026-07-25"
+abstract: >-
+  Reproducible AI-driven threat detection for cloud-native DevSecOps pipelines
+  with overlap-aware simulation, Isolation Forest / Random Forest / XGBoost,
+  rule-based SOC baseline, SHAP explainability, McNemar testing, and cross-domain
+  evaluation on the complete genuine CICIDS2017 MachineLearningCSV benchmark
+  (2,830,743 labelled network flows).
+keywords:
+  - DevSecOps
+  - threat detection
+  - machine learning
+  - MITRE ATT&CK
+  - cloud-native security
+  - CICIDS2017
+  - XGBoost
+  - SHAP
+  - CI/CD
+  - Kubernetes
+preferred-citation:
+  type: article
+  authors:
+    - given-names: Lord Kingsley
+      family-names: Baffoe
+      orcid: "https://orcid.org/0009-0001-2613-2875"
+  title: "AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark"
+  year: 2026
+  notes: "Camera-ready manuscript in preparation; repository artifact v1.0.0."

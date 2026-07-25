@@ -1,0 +1,9 @@
+{
+  "verified_at": "2026-07-25T14:14:59.261122+00:00",
+  "model_artifact": "prototype\\models\\threat_detector.joblib",
+  "model_timestamp_utc": "2026-07-25T14:14:48.494055+00:00",
+  "figures_count": 11,
+  "figures_expected": 11,
+  "status": "PASS",
+  "issues": []
+}
