@@ -4,7 +4,9 @@ Author: Lord Kingsley Baffoe
 Affiliation: St Mary's University, Twickenham, London, UK  
 ORCID: https://orcid.org/0009-0001-2613-2875  
 Contact: 2416509@live.stmarys.ac.uk | lkbaffoe@ipaygo.co.za  
-Repository: https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines
+Repository: https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines  
+Zenodo DOI: https://doi.org/10.5281/zenodo.21589032  
+Version: v1.0.1
 
 ---
 
@@ -312,7 +314,11 @@ We presented an AI-driven framework for detecting threats in cloud-native DevSec
 
 ## Data Availability Statement
 
-The complete artifact—including dataset generator, full eight-file CICIDS2017 adapter, SHAP analysis, trained models, evaluation scripts, thirteen figures, and CI pipeline—is available at https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines. With the official CICIDS2017 MachineLearningCSV files installed under `prototype/datasets/cicids2017/`, run `python prototype/train_evaluate.py` to reproduce all results; the pipeline auto-detects the full dataset and switches from single-file to full-dataset evaluation.
+The source code, trained models, reproducibility artifacts, figures, supplementary materials, and software are permanently archived on Zenodo at https://doi.org/10.5281/zenodo.21589032. The development repository remains available on GitHub. With the official CICIDS2017 MachineLearningCSV files installed under `prototype/datasets/cicids2017/`, run `python prototype/train_evaluate.py` to reproduce all results; the pipeline auto-detects the full dataset and switches from single-file to full-dataset evaluation.
+
+## Software Availability Statement
+
+The reproducible software artifact (Version v1.0.1) is archived on Zenodo at https://doi.org/10.5281/zenodo.21589032. Active development continues at https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines.
 
 ---
 

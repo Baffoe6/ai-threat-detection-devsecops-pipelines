@@ -109,4 +109,15 @@ Note: Document class remains `IEEEtran` `[conference]` as previously configured.
 
 ---
 
+## Archival status (complete)
+
+- [x] GitHub Release published (v1.0.1)
+- [x] Zenodo DOI assigned: https://doi.org/10.5281/zenodo.21589032
+- [x] Software archived
+- [x] Camera-ready repository
+
+See `paper/GITHUB_RELEASE_CHECKLIST.md` and `FINAL_ZENODO_UPDATE_REPORT.md`.
+
+---
+
 Layout-only camera-ready pass. Scientific results were not regenerated.

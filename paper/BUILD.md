@@ -50,6 +50,15 @@ pdflatex main.tex
 3. Verify figure resolution (300 DPI PNGs included)
 4. Check page limit for target venue (typically 6--8 pages IEEE conference)
 
+## Archival status
+
+- [x] GitHub Release published: v1.0.1 – Zenodo Metadata Update
+- [x] Zenodo DOI assigned: https://doi.org/10.5281/zenodo.21589032
+- [x] Software archived on Zenodo
+- [x] Camera-ready repository (layout + metadata synchronized)
+
+Cite the software via DOI: https://doi.org/10.5281/zenodo.21589032
+
 ## Troubleshooting
 
 | Issue | Fix |

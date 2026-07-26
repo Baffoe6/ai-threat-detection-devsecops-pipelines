@@ -3,7 +3,9 @@
 Project: AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark  
 Author: Lord Kingsley Baffoe, St Mary's University  
 ORCID: https://orcid.org/0009-0001-2613-2875  
-Repository: https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines  
+Zenodo DOI: https://doi.org/10.5281/zenodo.21589032  
+GitHub: https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines  
+Release: v1.0.1 – Zenodo Metadata Update  
 Authorship: Independent research confirmed. No supervisor acknowledgment is applicable.
 
 ---
@@ -105,4 +107,15 @@ GitHub Actions workflow `.github/workflows/ci.yml` runs the full pipeline on Pyt
 
 ## Contact
 
-Lord Kingsley Baffoe — 2416509@live.stmarys.ac.uk
+Lord Kingsley Baffoe — 2416509@live.stmarys.ac.uk  
+ORCID: https://orcid.org/0009-0001-2613-2875  
+Zenodo: https://doi.org/10.5281/zenodo.21589032
+
+---
+
+## Archival Status
+
+- [x] GitHub Release published (v1.0.1 – Zenodo Metadata Update)
+- [x] Zenodo DOI assigned: https://doi.org/10.5281/zenodo.21589032
+- [x] Software archived on Zenodo
+- [x] Camera-ready repository synchronized with archival metadata

@@ -4,7 +4,9 @@ Title: AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Dom
 Author: Lord Kingsley Baffoe  
 Affiliation: St Mary's University, Twickenham, London, UK  
 Email: 2416509@live.stmarys.ac.uk | lkbaffoe@ipaygo.co.za  
-Repository: https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines
+Repository: https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines  
+Zenodo DOI: https://doi.org/10.5281/zenodo.21589032  
+Release: v1.0.1
 
    
 
@@ -127,7 +129,8 @@ Figure placement: None
 
 ## Back Matter
 
-- Data Availability Statement → GitHub URL  
+- Data Availability Statement → Zenodo DOI https://doi.org/10.5281/zenodo.21589032 (GitHub development repo retained)  
+- Software Availability Statement → Zenodo Version v1.0.1  
 - Ethics Statement  
 - Acknowledgment (St Mary's University academic environment, CICIDS2017 dataset, and no-specific-funding statement)  
 - References (IEEE numeric from `references.bib`)

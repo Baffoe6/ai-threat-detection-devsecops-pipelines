@@ -9,33 +9,38 @@ authors:
     email: 2416509@live.stmarys.ac.uk
     orcid: "https://orcid.org/0009-0001-2613-2875"
 repository-code: "https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines"
-url: "https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines"
+url: "https://doi.org/10.5281/zenodo.21589032"
+doi: 10.5281/zenodo.21589032
 license: MIT
-version: 1.0.0
+version: "v1.0.1"
 date-released: "2026-07-25"
 abstract: >-
   Reproducible AI-driven threat detection for cloud-native DevSecOps pipelines
   with overlap-aware simulation, Isolation Forest / Random Forest / XGBoost,
   rule-based SOC baseline, SHAP explainability, McNemar testing, and cross-domain
   evaluation on the complete genuine CICIDS2017 MachineLearningCSV benchmark
-  (2,830,743 labelled network flows).
+  (2,830,743 labelled network flows). Permanently archived on Zenodo.
 keywords:
+  - Cybersecurity
   - DevSecOps
-  - threat detection
-  - machine learning
-  - MITRE ATT&CK
-  - cloud-native security
+  - Machine Learning
+  - Threat Detection
+  - Explainable AI
+  - Cloud Security
   - CICIDS2017
   - XGBoost
   - SHAP
-  - CI/CD
-  - Kubernetes
+  - Cross-Domain Evaluation
+  - Intrusion Detection
 preferred-citation:
-  type: article
+  type: software
   authors:
     - given-names: Lord Kingsley
       family-names: Baffoe
       orcid: "https://orcid.org/0009-0001-2613-2875"
   title: "AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark"
+  version: "v1.0.1"
   year: 2026
-  notes: "Camera-ready manuscript in preparation; repository artifact v1.0.0."
+  publisher: Zenodo
+  doi: 10.5281/zenodo.21589032
+  url: "https://doi.org/10.5281/zenodo.21589032"

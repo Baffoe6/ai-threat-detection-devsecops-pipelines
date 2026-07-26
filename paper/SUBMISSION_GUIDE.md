@@ -48,16 +48,18 @@ Title: AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Dom
 - [ ] Confirm the ablation-study table matches `ablation_study.png`
 
 ### Reproducibility (Artifact Evaluation)
-- [ ] GitHub repository public with tagged release (e.g., `v1.0-submission`)
+- [x] GitHub repository public with tagged release `v1.0.1` – Zenodo Metadata Update
+- [x] Zenodo DOI assigned: https://doi.org/10.5281/zenodo.21589032
+- [x] Software archived on Zenodo
 - [ ] README Quick Start verified on a fresh machine
 - [ ] `requirements.txt` pinned versions for submission
-- [ ] Include `LICENSE` (MIT) and `CONTRIBUTING.md`
-- [ ] Add `CITATION.cff` for automatic citation
+- [x] Include `LICENSE` (MIT) and `CONTRIBUTING.md`
+- [x] Add `CITATION.cff` for automatic citation
 
 ### Ethics & Data
-- [ ] Data Availability Statement included (simulated dataset, CICIDS2017, regeneration script)
-- [ ] Ethics statement included
-- [ ] No real credentials or production logs in repository
+- [x] Data Availability Statement included (Zenodo DOI + GitHub development repo; CICIDS2017 install guide)
+- [x] Ethics statement included
+- [x] No real credentials or production logs in repository
 
    
 
@@ -108,7 +110,7 @@ Example opening sentence:
 
 ## Post-Acceptance
 
-- Archive on Zenodo with DOI
+- [x] Archive on Zenodo with DOI (https://doi.org/10.5281/zenodo.21589032, Version v1.0.1)
 - Submit artifact to ACM/IEEE artifact evaluation if available
 - Write blog post / GitHub release notes for visibility
 - LinkedIn / academic-network announcement with key F1/AUC numbers

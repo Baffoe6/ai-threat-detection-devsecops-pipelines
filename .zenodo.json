@@ -9,26 +9,35 @@
     }
   ],
   "keywords": [
+    "Cybersecurity",
     "DevSecOps",
-    "threat detection",
-    "machine learning",
-    "cloud-native security",
-    "CI/CD",
-    "MITRE ATT&CK",
+    "Machine Learning",
+    "Threat Detection",
+    "Explainable AI",
+    "Cloud Security",
     "CICIDS2017",
     "XGBoost",
     "SHAP",
-    "anomaly detection",
-    "Kubernetes"
+    "Cross-Domain Evaluation",
+    "Intrusion Detection"
   ],
   "license": "mit",
   "upload_type": "software",
   "access_right": "open",
   "language": "eng",
+  "publication_date": "2026-07-25",
+  "version": "v1.0.1",
+  "doi": "10.5281/zenodo.21589032",
   "related_identifiers": [
     {
       "identifier": "https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines",
       "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines/releases/tag/v1.0.1",
+      "relation": "isIdenticalTo",
       "resource_type": "software",
       "scheme": "url"
     },
@@ -40,5 +49,5 @@
     }
   ],
   "communities": [],
-  "notes": "Author ORCID: https://orcid.org/0009-0001-2613-2875. Do not mint a DOI until GitHub release and camera-ready manuscript are finalised. CICIDS2017 raw CSV files are not redistributed; obtain from the Canadian Institute for Cybersecurity under their research terms."
+  "notes": "Author ORCID: https://orcid.org/0009-0001-2613-2875. GitHub release v1.0.1 – Zenodo Metadata Update. CICIDS2017 raw CSV files are not redistributed; obtain from the Canadian Institute for Cybersecurity under their research terms."
 }

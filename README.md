@@ -2,12 +2,16 @@
 
 Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21589032.svg)](https://doi.org/10.5281/zenodo.21589032)
+[![GitHub release](https://img.shields.io/github/v/release/Baffoe6/ai-threat-detection-devsecops-pipelines?include_prereleases&sort=semver&label=GitHub%20release)](https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines/releases/tag/v1.0.1)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 IEEE-style research prototype for machine learning threat detection in cloud-native DevSecOps CI/CD pipelines, with cross-domain evaluation on the complete CICIDS2017 MachineLearningCSV benchmark (2,830,743 flows).
 
 The pipeline generates overlap-aware DevSecOps telemetry, trains Isolation Forest, Random Forest, and XGBoost, compares against a rule-based SOC baseline, runs native CICIDS binary and multiclass validation plus transfer testing, and exposes a Flask REST API for inline scoring.
+
+This project is permanently archived on Zenodo with DOI [https://doi.org/10.5281/zenodo.21589032](https://doi.org/10.5281/zenodo.21589032). The development repository remains available on GitHub ([Baffoe6/ai-threat-detection-devsecops-pipelines](https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines)). GitHub release: [v1.0.1 – Zenodo Metadata Update](https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines/releases/tag/v1.0.1).
 
 ---
 
@@ -57,6 +61,7 @@ Manuscript: `paper/main.tex` → `paper/main.pdf` (camera-ready layout).
 ├── .github/workflows/     CI
 ├── requirements.txt
 ├── CITATION.cff
+├── .zenodo.json
 └── README.md
 ```
 
@@ -78,6 +83,8 @@ source venv/bin/activate
 
 pip install -r requirements.txt
 ```
+
+Prefer the Zenodo archive for a citable, frozen snapshot: [https://doi.org/10.5281/zenodo.21589032](https://doi.org/10.5281/zenodo.21589032).
 
 ### 2. Run the full experiment
 
@@ -172,6 +179,49 @@ python prototype/train_evaluate.py
 
 ---
 
+## Reproducibility
+
+- Single-command reproduction: `python prototype/train_evaluate.py`
+- Reviewer checklist: `paper/REPRODUCIBILITY_CHECKLIST.md`
+- Publication metrics: `results/publication_metrics.json`, `results/significance_tests.json`
+- Feature mapping: `paper/CICIDS2017_FEATURE_MAPPING.md`
+- Frozen archival snapshot: [https://doi.org/10.5281/zenodo.21589032](https://doi.org/10.5281/zenodo.21589032) (Version v1.0.1)
+
+---
+
+## Data Availability
+
+The source code, trained models, reproducibility artifacts, figures, supplementary materials, and software are permanently archived on Zenodo at [https://doi.org/10.5281/zenodo.21589032](https://doi.org/10.5281/zenodo.21589032). The development repository remains available on GitHub.
+
+CICIDS2017 raw MachineLearningCSV files are not redistributed; obtain them from the Canadian Institute for Cybersecurity under their research terms and place them under `prototype/datasets/cicids2017/`.
+
+---
+
+## Software Citation
+
+Lord Kingsley Baffoe. (2026). AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark (Version v1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21589032
+
+Machine-readable metadata: [`CITATION.cff`](CITATION.cff), [`.zenodo.json`](.zenodo.json).
+
+---
+
+## Citation
+
+```bibtex
+@software{baffoe2026aiddp_zenodo,
+  author       = {Baffoe, Lord Kingsley},
+  title        = {{AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark}},
+  month        = jul,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.1},
+  doi          = {10.5281/zenodo.21589032},
+  url          = {https://doi.org/10.5281/zenodo.21589032}
+}
+```
+
+---
+
 ## Compile the paper
 
 ```bash
@@ -195,29 +245,13 @@ Completed:
 - Thirteen publication figures + camera-ready IEEE LaTeX/PDF
 - Genuine full CICIDS2017 binary, multiclass, transfer, and McNemar evaluation
 - Flask API, CI workflow, CITATION.cff / Zenodo metadata
+- GitHub release v1.0.1 published
+- Zenodo archival and DOI assigned: https://doi.org/10.5281/zenodo.21589032
 
 Future work:
 
 - Real Falco / Kubernetes audit-log integration
 - Docker packaging and Kubernetes deployment manifests
-
----
-
-## Citation
-
-Repository metadata updated for Zenodo archival and DOI registration.
-
-```bibtex
-@article{baffoe2026aiddp,
-  title={AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark},
-  author={Baffoe, Lord Kingsley},
-  journal={In preparation},
-  year={2026},
-  note={https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines}
-}
-```
-
-Also see [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
 
 ---
 
@@ -235,4 +269,5 @@ St Mary's University, Twickenham, London, UK
 
 - ORCID: [0009-0001-2613-2875](https://orcid.org/0009-0001-2613-2875)  
 - Email: 2416509@live.stmarys.ac.uk | lkbaffoe@ipaygo.co.za  
-- GitHub: [Baffoe6/ai-threat-detection-devsecops-pipelines](https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines)
+- GitHub: [Baffoe6/ai-threat-detection-devsecops-pipelines](https://github.com/Baffoe6/ai-threat-detection-devsecops-pipelines)  
+- Zenodo: [https://doi.org/10.5281/zenodo.21589032](https://doi.org/10.5281/zenodo.21589032)
