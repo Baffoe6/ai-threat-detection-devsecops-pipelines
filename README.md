@@ -205,6 +205,8 @@ Future work:
 
 ## Citation
 
+Repository metadata updated for Zenodo archival and DOI registration.
+
 ```bibtex
 @article{baffoe2026aiddp,
   title={AI-Driven Threat Detection in Cloud-Native DevSecOps Pipelines: Cross-Domain Evaluation Using the Complete CICIDS2017 Benchmark},
